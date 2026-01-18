@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>67 Hunt — Game</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html, body { height: 100%; margin: 0; }
+    #cameraContainer { position: fixed; inset: 0; display:flex; flex-direction:column; background:black; color:white; }
+    video { width: 100%; height: 100%; object-fit: cover; transform: scaleX(1); }
+    .overlay { position: absolute; inset: 0; display:flex; flex-direction:column; justify-content:space-between; pointer-events: none; }
+    .controls { pointer-events: auto; display:flex; gap:8px; padding:12px; align-items:center; }
+    .bigbtn { padding:12px 18px; border-radius:10px; font-weight:600; }
+    .small { padding:8px 10px; border-radius:8px; font-weight:600; }
+  </style>
+</head>
+<body>
+  <div id="cameraContainer">
+    <video id="video" autoplay playsinline></video>
+
+    <div class="overlay">
+      <div style="padding:12px;">
+        <div id="timeLeft" class="text-lg font-bold">05:00</div>
+        <div id="scoreDisplay" class="text-sm">Score: 0</div>
+      </div>
+
+      <div class="controls" style="justify-content:center;">
+        <button id="flipBtn" class="small bg-slate-800 text-white pointer-events:auto">Flip</button>
+        <button id="zoomIn" class="small bg-slate-800 text-white">＋</button>
+        <button id="zoomOut" class="small bg-slate-800 text-white">－</button>
+        <button id="captureBtn" class="bigbtn bg-indigo-600 text-white">Capture</button>
+        <button id="exitBtn" class="small bg-rose-500 text-white">Exit</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="/app/js/game.js"></script>
+</body>
+</html>

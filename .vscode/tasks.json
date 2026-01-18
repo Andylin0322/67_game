@@ -1,0 +1,26 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run FastAPI Server",
+            "type": "shell",
+            "options": {
+                "cwd": "${workspaceFolder}/backend"
+            },
+            "command": "source ${workspaceFolder}/venv/bin/activate && uvicorn server:app --reload --host 0.0.0.0 --port 8000",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run ngrok",
+            "type": "shell",
+            "command": "ngrok http 8000",
+            "problemMatcher": []
+        },
+        {
+            "label": "Run Server + ngrok",
+            "dependsOn": ["Run FastAPI Server", "Run ngrok"],
+            "dependsOrder": "parallel",
+            "group": "build"
+        }
+    ]
+}
