@@ -1,6 +1,7 @@
 from find_67 import Find_67
 import cv2
 
+
 detector = Find_67(use_gpu=False)
 while True:
     file_path = input("file path: ")
@@ -11,3 +12,4 @@ while True:
         break
     
     print(detector.get_67_count(file_path))  # Example usage
+

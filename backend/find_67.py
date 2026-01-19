@@ -8,6 +8,7 @@ class Find_67:
         self.reader = easyocr.Reader(['en'], gpu=use_gpu)
 
     def _preprocess(self, img_path):
+        """Reference preprocessing logic kept intact."""
         img = cv2.imread(img_path)
         if img is None:
             return None
@@ -22,26 +23,54 @@ class Find_67:
         clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8,8))
         return clahe.apply(gray)
 
-    def get_67_count(self, img_path, min_confidence=0.35):
-        """
-        Returns the number of '67' instances found in the image.
-        """
-        processed_img = self._preprocess(img_path)
-        if processed_img is None:
+    def get_67_count(self, img_path, min_confidence=0.25):
+        img = cv2.imread(img_path)
+        if img is None: 
             return 0
+
+        # 1. Resize to speed up CPU processing (Prevents the 1-minute lag)
+        h, w = img.shape[:2]
+        new_h = 800 # Fixed height for consistency
+        new_w = int(w * (new_h / h))
+        img = cv2.resize(img, (new_w, new_h), interpolation=cv2.INTER_AREA)
+
+        # 2. Convert to Grayscale
+        gray = cv2.cvtColor(img, cv2.COLOR_BGR2GRAY)
         
-        # allowlist restricts characters to numbers only
-        # paragraph=False ensures we count individual instances
-        ocr_results = self.reader.readtext(processed_img, 
-                                           allowlist='0123456789',
-                                           paragraph=True,
-                                           x_ths=0.5)
-        
+        # 3. OCR with Paragraph Mode
+        # REMOVED allowlist: This prevents the AI from forcing letters into number shapes.
+        ocr_results = self.reader.readtext(
+            gray, 
+            paragraph=True
+        )
+
         count = 0
-        for (_, text, prob) in ocr_results:
-            print(f"Detected: '{text}' with confidence {prob:.2f}") # ADD THIS LINE
-            if '67' in text and prob >= min_confidence:
-                # Count how many times '67' appears in this specific text block
-                count += text.count('67')
-        
+        for (bbox, text) in ocr_results:
+            # Filtering logic: Only keep digits for the '67' check.
+            # This ignores blocks like "find us at" because they contain no digits.
+            clean_text = "".join(ch for ch in text if ch.isdigit())
+            
+            # Count occurrences of '67' in the digit-only version of the string
+            found_in_block = clean_text.count("67")
+            count += found_in_block
+            
+            print(f"DEBUG: Found block '{text}' | Cleaned: '{clean_text}' | '67' Count: {found_in_block}") 
+            
+            # Draw the visual debug boxes
+            top_left = tuple(map(int, bbox[0]))
+            bottom_right = tuple(map(int, bbox[2]))
+
+            # Green box for successful detection, Red if it hallucinated text but no '67'
+            color = (0, 255, 0) if found_in_block > 0 else (0, 0, 255)
+            cv2.rectangle(img, top_left, bottom_right, color, 2)
+            
+            cv2.putText(img, text, (top_left[0], top_left[1] - 10),
+                        cv2.FONT_HERSHEY_SIMPLEX, 0.6, color, 2)
+            
+            print(f"DEBUG: Location at {top_left}")
+
+        output_path = "/Users/zihaolin/Projects/67_game/backend/debug/output.jpg"
+        cv2.imwrite(output_path, img)
+        print(f"Visual debug saved to: {output_path}")
+                
         return count

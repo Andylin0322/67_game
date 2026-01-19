@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PROJECT 67 // TERMINAL</title>
+    <link rel="stylesheet" href="static/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <div class="cyber-overlay"></div>
+    
+    <div class="container">
+        <header class="cyber-header">
+            <h1 class="glitch" data-text="PROJECT_67">PROJECT_67</h1>
+            <div class="status-bar">SYSTEM_ACTIVE // USER: NEON_STALKER</div>
+        </header>
+
+        <div class="grid-layout">
+            
+            <div class="widget-col">
+                <section class="widget scan-widget">
+                    <div class="widget-header">SCANNER_V2.0</div>
+                    <div class="viewfinder-container">
+                        <div class="scanner-line"></div>
+                        <div class="viewfinder">
+                            <span class="corner tl"></span><span class="corner tr"></span>
+                            <span class="corner bl"></span><span class="corner br"></span>
+                        </div>
+                    </div>
+                    <button class="cyber-btn">INITIALIZE SCAN</button>
+                </section>
+
+                <section class="widget stats-widget">
+                    <div class="widget-header">PERSONAL_METRICS</div>
+                    <div class="stat-grid">
+                        <div class="stat-item">
+                            <label>LIFETIME_FINDS</label>
+                            <div id="lifetime-count" class="value">0</div>
+                        </div>
+                        <div class="stat-item">
+                            <label>STREAK</label>
+                            <div id="streak-count" class="value">0d</div>
+                            <div id="habitGrid" class="habit-grid"></div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="widget-col">
+                <section class="widget leaderboard-widget">
+                    <div class="widget-header">RANK_HATCHERY</div>
+                    <div class="lb-tabs">
+                        <button class="active">GLOBAL</button>
+                        <button>FRIENDS</button>
+                    </div>
+                    <div class="lb-filters">
+                        <span>DAILY</span><span>WEEKLY</span><span class="active">MONTHLY</span>
+                    </div>
+                    <ul class="lb-list">
+                        <li class="top-3"><span>01</span> <span>CYBER_GHOST</span> <span>8,900</span></li>
+                        <li class="top-3"><span>02</span> <span>VOID_WALKER</span> <span>7,450</span></li>
+                        <li><span>03</span> <span>67_ADDICT</span> <span>5,200</span></li>
+                        <li><span>14</span> <span>YOU</span> <span>1,267</span></li>
+                    </ul>
+                </section>
+            </div>
+
+            <div class="widget-col full-width-laptop">
+                <section class="widget map-widget">
+                    <div class="widget-header">GEOSPATIAL_DISTRIBUTION</div>
+                    <div id="map" style="height: 300px; width: 100%;"></div>
+                    <button class="map-expand">EXPAND_COORDINATES</button>
+                </section>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="static/script.js"></script>
+</body>
+</html>

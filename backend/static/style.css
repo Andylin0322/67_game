@@ -1,0 +1,78 @@
+:root {
+    --bg: #050505;
+    --neon-cyan: #00f3ff;
+    --neon-yellow: #f3f315;
+    --dark-widget: #111114;
+    --glow-cyan: 0 0 10px rgba(0, 243, 255, 0.5);
+}
+
+body {
+    background-color: var(--bg);
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+    margin: 0;
+    padding: 10px;
+    height: 100vh;
+}
+
+/* WIDGET BASE */
+.widget {
+    background: var(--dark-widget);
+    border: 1px solid #222;
+    padding: 15px;
+    margin-bottom: 20px;
+    position: relative;
+    box-shadow: inset 0 0 15px rgba(0,0,0,0.5);
+}
+
+.widget-header {
+    font-size: 0.8rem;
+    color: var(--neon-cyan);
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+/* NEON GLOWS */
+.scan-widget { border-left: 3px solid var(--neon-yellow); }
+.stats-widget { border-left: 3px solid var(--neon-cyan); }
+
+.cyber-btn {
+    width: 100%;
+    background: transparent;
+    border: 1px solid var(--neon-yellow);
+    color: var(--neon-yellow);
+    padding: 10px;
+    cursor: pointer;
+    box-shadow: 0 0 5px var(--neon-yellow);
+    transition: 0.3s;
+}
+
+.cyber-btn:hover {
+    background: var(--neon-yellow);
+    color: black;
+    box-shadow: 0 0 20px var(--neon-yellow);
+}
+
+/* RESPONSIVE GRID */
+.grid-layout {
+    display: flex;
+    flex-direction: column;
+}
+
+@media (min-width: 1024px) {
+    .grid-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+    .full-width-laptop { grid-column: span 2; }
+}
+
+/* MAP STYLING */
+#map {
+    height: 300px;
+    background: #000;
+    filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%); /* Dark map hack */
+}
