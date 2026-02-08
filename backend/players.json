@@ -1,6 +1,20 @@
 {
     "NEON_STALKER": {
-        "lifetime_finds": 0,
-        "streak": 0
+        "password": "...",
+        "region": "NA",
+        "friends": ["andrew","CYBER_GHOST"],
+        "lifetime_finds": 100,
+        "daily_finds": 10,
+        "total_score": 1000,
+        "last_login": "2023-10-27" 
+    },
+    "andrew": {
+        "password": "HAKUNAMATATA1!",
+        "region": "Asia",
+        "friends": ["NEON_STALKER"],
+        "lifetime_finds": 9,
+        "daily_finds": 0,
+        "total_score": 900,
+        "last_login": "2023-10-27" 
     }
 }

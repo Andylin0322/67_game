@@ -1,85 +1,170 @@
-document.addEventListener("DOMContentLoaded", () => {
-    console.log("Terminal Initialized...");
+// --- STATE MANAGEMENT ---
+let currentUser = null;
 
-    // 1. Build Habit Tracker (Safe Check)
-    const grid = document.getElementById('habitGrid');
-    if (grid) {
-        grid.innerHTML = ''; // Clear placeholder
-        for (let i = 0; i < 30; i++) {
-            const day = document.createElement('div');
-            day.style.width = '12px';
-            day.style.height = '12px';
-            day.style.background = Math.random() > 0.7 ? '#f3f315' : '#222';
-            day.style.boxShadow = day.style.background === '#f3f315' ? '0 0 5px #f3f315' : 'none';
-            grid.appendChild(day);
+// --- DOM ELEMENTS ---
+const authSection = document.getElementById('auth-section');
+const dashboardSection = document.getElementById('dashboard-section');
+const navUser = document.getElementById('nav-user');
+const navAuth = document.getElementById('nav-auth');
+const loginForm = document.getElementById('login-form');
+const signupForm = document.getElementById('signup-form');
+
+// --- INITIALIZATION ---
+window.onload = checkSession;
+
+async function checkSession() {
+    try {
+        const res = await fetch('/api/me');
+        if (res.ok) {
+            const data = await res.json();
+            loginUser(data);
+        } else {
+            showAuthSection();
         }
+    } catch (e) {
+        showAuthSection();
     }
+}
 
-    // 2. Map Initialization (Safe Check)
-    const mapElement = document.getElementById('map');
-    if (mapElement) {
-        // We initialize map and use a 'Dark Mode' filter via Leaflet
-        const map = L.map('map').setView([1.3521, 103.8198], 12);
-        
-        L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', {
-            attribution: '&copy; OpenStreetMap'
-        }).addTo(map);
+// --- AUTHENTICATION ---
+function showAuthSection() {
+    authSection.classList.remove('hidden');
+    dashboardSection.classList.add('hidden');
+    navUser.classList.add('hidden');
+    navAuth.classList.remove('hidden');
+}
 
-        // Fix for maps sometimes appearing grey/blank on load
-        setTimeout(() => {
-            map.invalidateSize();
-        }, 500);
-    }
-});
-
-// 3. Fix for ngrok 'Invalid Authorization' browser noise
-// This helps if you use fetch() calls later
-const headers = new Headers({
-    "ngrok-skip-browser-warning": "69420"
-});
-
-document.addEventListener("DOMContentLoaded", () => {
-    const scanBtn = document.querySelector('.cyber-btn');
+function loginUser(userData) {
+    currentUser = userData;
+    // Update UI
+    document.getElementById('display-username').innerText = userData.username;
     
-    // Create a hidden file input to trigger the camera/gallery
-    const fileInput = document.createElement('input');
-    fileInput.type = 'file';
-    fileInput.accept = 'image/*';
-    fileInput.capture = 'environment'; // Triggers back camera on mobile
-    fileInput.style.display = 'none';
-    document.body.appendChild(fileInput);
+    // Update Stats
+    document.getElementById('stat-finds').innerText = userData.lifetime_finds;
+    document.getElementById('stat-score').innerText = userData.total_score;
 
-    scanBtn.addEventListener('click', () => {
-        fileInput.click(); // Open camera/album
-    });
+    // Toggle Sections
+    authSection.classList.add('hidden');
+    dashboardSection.classList.remove('hidden');
+    navUser.classList.remove('hidden');
+    navAuth.classList.add('hidden');
+}
 
-    fileInput.addEventListener('change', async (e) => {
-        const file = e.target.files[0];
-        if (!file) return;
-
-        // Visual feedback: Change button text to "SCANNING..."
-        scanBtn.innerText = "UPLOADING_TO_TERMINAL...";
-        
-        const formData = new FormData();
-        formData.append("file", file);
-
-        try {
-            const response = await fetch("/api/submit", {
-                method: "POST",
-                body: formData,
-                headers: { "ngrok-skip-browser-warning": "true" }
-            });
-            const result = await response.json();
-
-            // Update the UI with results
-            document.getElementById('lifetime-count').innerText = result.found;
-            alert(`SUCCESS: Found ${result.found} | Points: ${result.points_earned}`);
-            
-        } catch (err) {
-            console.error("SCAN_ERROR:", err);
-            alert("SYSTEM_FAILURE: Could not reach backend.");
-        } finally {
-            scanBtn.innerText = "INITIALIZE SCAN";
+async function handleAuth(e, type) {
+    e.preventDefault();
+    const form = e.target;
+    const formData = new FormData(form);
+    const errorBox = document.getElementById(`${type}-error`);
+    
+    // Simple Client-side validation
+    if (type === 'signup') {
+        if (formData.get('password') !== formData.get('confirm_password')) {
+            errorBox.innerText = "PASSWORDS_DO_NOT_MATCH";
+            return;
         }
-    });
-});
+    }
+
+    try {
+        const res = await fetch(`/api/${type}`, {
+            method: 'POST',
+            body: formData
+        });
+        
+        const data = await res.json();
+
+        if (res.ok) {
+            // Fetch fresh user data to populate dashboard
+            checkSession(); 
+        } else {
+            errorBox.innerText = data.detail || "ACCESS_DENIED";
+        }
+    } catch (err) {
+        errorBox.innerText = "CONNECTION_ERROR";
+    }
+}
+
+async function logout() {
+    await fetch('/api/logout', { method: 'POST' });
+    location.reload();
+}
+
+// Toggle between Login and Signup forms
+let isLoginMode = true;
+function toggleAuthMode() {
+    isLoginMode = !isLoginMode;
+    if (isLoginMode) {
+        loginForm.classList.remove('hidden');
+        signupForm.classList.add('hidden');
+        document.getElementById('toggle-text').innerText = "CREATE_NEW_ACCOUNT";
+    } else {
+        loginForm.classList.add('hidden');
+        signupForm.classList.remove('hidden');
+        document.getElementById('toggle-text').innerText = "BACK_TO_LOGIN";
+    }
+}
+
+// --- SUBMISSION LOGIC ---
+const cameraInput = document.getElementById('camera-input');
+const galleryInput = document.getElementById('gallery-input');
+const scannerLine = document.querySelector('.scanner-line');
+const instructionText = document.getElementById('instruction-text');
+const resultImg = document.getElementById('result-image');
+const scanResults = document.getElementById('scan-results');
+
+cameraInput.addEventListener('change', handleFileSelect);
+galleryInput.addEventListener('change', handleFileSelect);
+
+async function handleFileSelect(event) {
+    const file = event.target.files[0];
+    if (!file) return;
+
+    // Reset UI for new scan
+    instructionText.innerText = "PROCESSING_DATA...";
+    scannerLine.classList.add('active');
+    resultImg.classList.add('hidden');
+    scanResults.classList.add('hidden');
+
+    const formData = new FormData();
+    formData.append('file', file);
+
+    try {
+        const response = await fetch('/api/submit', {
+            method: 'POST',
+            body: formData
+        });
+
+        if (response.status === 401) {
+            alert("SESSION_EXPIRED");
+            location.reload();
+            return;
+        }
+
+        const data = await response.json();
+        
+        // Stop Animation
+        scannerLine.classList.remove('active');
+        instructionText.innerText = ""; // Clear text to show image
+
+        // Show Image
+        // Append a timestamp to prevent browser caching of the same filename
+        resultImg.src = `${data.image_url}?t=${new Date().getTime()}`;
+        resultImg.classList.remove('hidden');
+
+        // Update Stats in Bar
+        document.getElementById('stat-finds').innerText = data.total_lifetime;
+        document.getElementById('stat-score').innerText = data.total_score;
+
+        // Show Scan Result Details
+        document.getElementById('res-found').innerText = data.found;
+        document.getElementById('res-points').innerText = "+" + data.new_points;
+        scanResults.classList.remove('hidden');
+
+    } catch (error) {
+        console.error(error);
+        instructionText.innerText = "ERROR_IN_TRANSMISSION";
+        scannerLine.classList.remove('active');
+    }
+    
+    // Clear input
+    event.target.value = '';
+}

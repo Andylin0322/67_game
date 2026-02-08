@@ -5,79 +5,95 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PROJECT 67 // TERMINAL</title>
     <link rel="stylesheet" href="static/style.css">
-    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
 </head>
 <body>
     <div class="cyber-overlay"></div>
     
-    <div class="container">
-        <header class="cyber-header">
-            <h1 class="glitch" data-text="PROJECT_67">PROJECT_67</h1>
-            <div class="status-bar">SYSTEM_ACTIVE // USER: NEON_STALKER</div>
-        </header>
-
-        <div class="grid-layout">
-            
-            <div class="widget-col">
-                <section class="widget scan-widget">
-                    <div class="widget-header">SCANNER_V2.0</div>
-                    <div class="viewfinder-container">
-                        <div class="scanner-line"></div>
-                        <div class="viewfinder">
-                            <span class="corner tl"></span><span class="corner tr"></span>
-                            <span class="corner bl"></span><span class="corner br"></span>
-                        </div>
-                    </div>
-                    <button class="cyber-btn">INITIALIZE SCAN</button>
-                </section>
-
-                <section class="widget stats-widget">
-                    <div class="widget-header">PERSONAL_METRICS</div>
-                    <div class="stat-grid">
-                        <div class="stat-item">
-                            <label>LIFETIME_FINDS</label>
-                            <div id="lifetime-count" class="value">0</div>
-                        </div>
-                        <div class="stat-item">
-                            <label>STREAK</label>
-                            <div id="streak-count" class="value">0d</div>
-                            <div id="habitGrid" class="habit-grid"></div>
-                        </div>
-                    </div>
-                </section>
-            </div>
-
-            <div class="widget-col">
-                <section class="widget leaderboard-widget">
-                    <div class="widget-header">RANK_HATCHERY</div>
-                    <div class="lb-tabs">
-                        <button class="active">GLOBAL</button>
-                        <button>FRIENDS</button>
-                    </div>
-                    <div class="lb-filters">
-                        <span>DAILY</span><span>WEEKLY</span><span class="active">MONTHLY</span>
-                    </div>
-                    <ul class="lb-list">
-                        <li class="top-3"><span>01</span> <span>CYBER_GHOST</span> <span>8,900</span></li>
-                        <li class="top-3"><span>02</span> <span>VOID_WALKER</span> <span>7,450</span></li>
-                        <li><span>03</span> <span>67_ADDICT</span> <span>5,200</span></li>
-                        <li><span>14</span> <span>YOU</span> <span>1,267</span></li>
-                    </ul>
-                </section>
-            </div>
-
-            <div class="widget-col full-width-laptop">
-                <section class="widget map-widget">
-                    <div class="widget-header">GEOSPATIAL_DISTRIBUTION</div>
-                    <div id="map" style="height: 300px; width: 100%;"></div>
-                    <button class="map-expand">EXPAND_COORDINATES</button>
-                </section>
-            </div>
-
+    <nav class="cyber-nav">
+        <div class="nav-brand">PROJECT_67</div>
+        <div id="nav-user" class="nav-user hidden">
+            <div class="user-avatar"></div>
+            <span id="display-username">USER</span>
+            <button class="logout-btn" onclick="logout()">[LOGOUT]</button>
         </div>
+        <div id="nav-auth" class="nav-auth">
+            <button onclick="showAuth('login')">LOGIN</button> // 
+            <button onclick="showAuth('signup')">SIGNUP</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        
+        <section id="auth-section" class="widget main-widget">
+            <div class="widget-header">AUTHENTICATION_REQUIRED</div>
+            <div class="auth-forms">
+                <form id="login-form" onsubmit="handleAuth(event, 'login')">
+                    <h3>// IDENTIFY YOURSELF</h3>
+                    <input type="text" name="username" placeholder="USERNAME" required>
+                    <input type="password" name="password" placeholder="PASSWORD" required>
+                    <p class="error-msg" id="login-error"></p>
+                    <button type="submit" class="cyber-btn">ACCESS_TERMINAL</button>
+                </form>
+
+                <form id="signup-form" class="hidden" onsubmit="handleAuth(event, 'signup')">
+                    <h3>// NEW_OPERATOR_REGISTRATION</h3>
+                    <input type="text" name="username" placeholder="CHOOSE_CODENAME" required>
+                    <input type="password" name="password" placeholder="PASSWORD" required>
+                    <input type="password" name="confirm_password" placeholder="CONFIRM_PASSWORD" required>
+                    <p class="error-msg" id="signup-error"></p>
+                    <button type="submit" class="cyber-btn">INITIALIZE_ACCOUNT</button>
+                </form>
+            </div>
+            <div class="auth-toggle">
+                <span id="toggle-text" onclick="toggleAuthMode()">CREATE_NEW_ACCOUNT</span>
+            </div>
+        </section>
+
+        <section id="dashboard-section" class="hidden">
+            
+            <div class="stats-bar">
+                <div class="stat-box">
+                    <label>LIFETIME_FINDS</label>
+                    <div id="stat-finds" class="value">0</div>
+                </div>
+                <div class="stat-box">
+                    <label>TOTAL_SCORE</label>
+                    <div id="stat-score" class="value">0</div>
+                </div>
+            </div>
+
+            <div class="widget main-widget">
+                <div class="widget-header">SCANNER_V2.0</div>
+                
+                <div class="viewfinder" id="viewfinder">
+                    <div class="scanner-line"></div>
+                    <span class="corner tl"></span><span class="corner tr"></span>
+                    <span class="corner bl"></span><span class="corner br"></span>
+                    
+                    <div id="instruction-text" class="instruction-text">READY_FOR_INPUT</div>
+                    
+                    <img id="result-image" class="result-img hidden" src="" alt="Scan Result">
+                </div>
+
+                <div id="scan-results" class="scan-results hidden">
+                    <div class="result-row">
+                        <span>TARGETS: <b id="res-found" style="color:var(--neon-green)">0</b></span>
+                        <span>POINTS: <b id="res-points" style="color:var(--neon-green)">0</b></span>
+                    </div>
+                </div>
+
+                <div class="controls">
+                    <button class="cyber-btn" onclick="document.getElementById('camera-input').click()">[ CAM ]</button>
+                    <button class="cyber-btn secondary" onclick="document.getElementById('gallery-input').click()">[ FILE ]</button>
+                </div>
+
+                <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
+                <input type="file" id="gallery-input" accept="image/*" hidden>
+            </div>
+
+        </section>
     </div>
 
-    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
     <script src="static/script.js"></script>
 </body>
 </html>

@@ -66,11 +66,5 @@ class Find_67:
             
             cv2.putText(img, text, (top_left[0], top_left[1] - 10),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.6, color, 2)
-            
-            print(f"DEBUG: Location at {top_left}")
-
-        output_path = "/Users/zihaolin/Projects/67_game/backend/debug/output.jpg"
-        cv2.imwrite(output_path, img)
-        print(f"Visual debug saved to: {output_path}")
                 
-        return count
+        return count,img
