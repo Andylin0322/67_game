@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PROJECT 67 // TERMINAL</title>
     <link rel="stylesheet" href="static/style.css">
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.css" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet.markercluster@1.4.1/dist/MarkerCluster.Default.css" />
+    <script src="https://unpkg.com/leaflet.markercluster@1.4.1/dist/leaflet.markercluster.js"></script>
 </head>
 <body>
     <div class="cyber-overlay"></div>
@@ -89,6 +96,80 @@
 
                 <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
                 <input type="file" id="gallery-input" accept="image/*" hidden>
+            </div>
+
+            <div class="leaderboard-container">
+                <div class="leaderboard-header">
+                    <h2 class="glitch" data-text="NET_RANKINGS">NET_RANKINGS</h2>
+                    
+                    <div class="lb-controls">
+                        <div class="lb-select-group">
+                            <label>SCOPE:</label>
+                            <select id="lb-scope" onchange="fetchLeaderboard()">
+                                <option value="global">GLOBAL</option>
+                                <option value="regional">REGIONAL</option>
+                                <option value="friends">FRIENDS</option>
+                            </select>
+                        </div>
+                        <div class="lb-select-group">
+                            <label>TIME:</label>
+                            <select id="lb-timeframe" onchange="fetchLeaderboard()">
+                                <option value="all_time">ALL TIME</option>
+                                <option value="weekly">WEEKLY</option>
+                                <option value="daily">DAILY</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leaderboard-body custom-scrollbar">
+                    <table id="lb-table">
+                        <thead>
+                            <tr>
+                                <th>RK</th>
+                                <th>OPERATIVE</th>
+                                <th>RGN</th>
+                                <th>SCORE</th>
+                            </tr>
+                        </thead>
+                        <tbody id="lb-content">
+                            </tbody>
+                    </table>
+                </div>
+                
+                <div class="lb-footer">
+                    STATUS: <span class="blink">LIVE</span>
+                </div>
+            </div>
+            <div class="widget main-widget">
+                <div class="widget-header">COMMUNICATIONS_UPLINK</div>
+                
+                <div class="social-input-group">
+                    <input type="text" id="friend-target-input" placeholder="ENTER_OPERATIVE_ID">
+                    <button class="cyber-btn small" onclick="sendFriendRequest()">[ SEND_REQ ]</button>
+                </div>
+                <div id="social-msg" class="social-msg"></div>
+
+                <div class="social-split">
+                    <div class="social-col">
+                        <h4 style="color:var(--neon-red)">// PENDING_INBOUND</h4>
+                        <ul id="pending-list" class="social-list">
+                            </ul>
+                    </div>
+                    
+                    <div class="social-col">
+                        <h4 style="color:var(--neon-green)">// ESTABLISHED_LINKS</h4>
+                        <ul id="friends-list" class="social-list">
+                            </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="widget main-widget">
+                <div class="widget-header">SECTOR_HEATMAP // SINGAPORE_GRID</div>
+                <div id="map-container" style="height: 500px; width: 100%; background: #001100;"></div>
+                <div class="map-status">
+                    DENSITY_SCAN: <span id="map-status-text" class="blink">OFFLINE</span>
+                </div>
             </div>
 
         </section>

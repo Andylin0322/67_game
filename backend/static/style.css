@@ -134,3 +134,220 @@ body {
     background: linear-gradient(rgba(0,0,0,0) 50%, rgba(0,0,0,0.1) 50%);
     background-size: 100% 4px; pointer-events: none; z-index: 0;
 }
+
+/* --- LEADERBOARD STYLES --- */
+.leaderboard-container {
+    background: rgba(0, 0, 0, 0.85);
+    border: 1px solid #00ff00;
+    box-shadow: 0 0 15px rgba(0, 255, 0, 0.2);
+    width: 100%;
+    max-width: 500px; /* Adjust as needed */
+    margin: 20px auto;
+    font-family: 'Courier New', monospace;
+    color: #00ff00;
+    display: flex;
+    flex-direction: column;
+    height: 400px; /* Fixed height for scrolling */
+}
+
+.leaderboard-header {
+    background: #001100;
+    padding: 15px;
+    border-bottom: 1px solid #00ff00;
+    text-align: center;
+}
+
+.lb-controls {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 10px;
+    font-size: 0.8rem;
+}
+
+select {
+    background: #000;
+    color: #00ff00;
+    border: 1px solid #00ff00;
+    padding: 3px;
+    font-family: inherit;
+    cursor: pointer;
+}
+
+/* Scrollable Body */
+.leaderboard-body {
+    flex-grow: 1;
+    overflow-y: auto;
+    padding: 0;
+}
+
+/* Table Styling */
+#lb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+#lb-table th {
+    text-align: left;
+    padding: 10px;
+    background: #002200;
+    position: sticky;
+    top: 0;
+    z-index: 2; /* Keep headers on top */
+}
+
+#lb-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid #003300;
+}
+
+/* Zebra Striping */
+#lb-table tr:nth-child(even) {
+    background: rgba(0, 255, 0, 0.05);
+}
+
+/* Top 3 Highlighting */
+#lb-table tr:nth-child(1) { color: #ffff00; text-shadow: 0 0 5px #ffff00; } /* Gold */
+#lb-table tr:nth-child(2) { color: #e0e0e0; } /* Silver */
+#lb-table tr:nth-child(3) { color: #cd7f32; } /* Bronze */
+
+/* Custom Scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+    width: 8px;
+}
+.custom-scrollbar::-webkit-scrollbar-track {
+    background: #001100;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb {
+    background: #00ff00;
+    border-radius: 4px;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+    background: #ccffcc;
+}
+
+.lb-footer {
+    padding: 5px;
+    text-align: right;
+    font-size: 0.7rem;
+    border-top: 1px solid #00ff00;
+}
+
+.blink {
+    animation: blinker 1.5s linear infinite;
+}
+
+@keyframes blinker {
+    50% { opacity: 0; }
+}
+
+/* --- SOCIAL WIDGET STYLES --- */
+.social-input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+#friend-target-input {
+    flex-grow: 1;
+    background: transparent;
+    border: 1px solid var(--neon-green);
+    color: var(--neon-green);
+    padding: 8px;
+    font-family: 'Courier New', monospace;
+}
+
+.social-split {
+    display: flex;
+    gap: 10px;
+    border-top: 1px dashed #333;
+    padding-top: 10px;
+}
+
+.social-col {
+    flex: 1;
+}
+
+.social-col h4 {
+    margin: 0 0 5px 0;
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    font-size: 0.9rem;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+.social-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #111;
+}
+
+.req-actions button {
+    background: transparent;
+    border: 1px solid;
+    cursor: pointer;
+    font-size: 0.7rem;
+    margin-left: 5px;
+    padding: 2px 5px;
+}
+
+.btn-accept { color: var(--neon-green); border-color: var(--neon-green); }
+.btn-decline { color: var(--neon-red); border-color: var(--neon-red); }
+
+.social-msg {
+    font-size: 0.8rem;
+    height: 20px;
+    margin-bottom: 10px;
+}
+
+/* --- CUSTOM CLUSTER STYLES --- */
+
+/* The Cluster Bubble (Small/Medium/Large) */
+.marker-cluster-small, 
+.marker-cluster-medium, 
+.marker-cluster-large {
+    background-color: rgba(0, 50, 0, 0.6); /* Dark Green translucent background */
+}
+
+/* The Inner Circle */
+.marker-cluster div {
+    background-color: #000; /* Black Center */
+    color: #00ff00;         /* Neon Text */
+    border: 1px solid #00ff00;
+    font-family: 'Courier New', monospace;
+    font-weight: bold;
+    border-radius: 50%;
+    text-align: center;
+    box-shadow: 0 0 5px #00ff00; /* Glowing effect */
+}
+
+/* Individual Pin Style */
+/* --- TACTICAL PIN UPGRADE --- */
+.tactical-pin {
+    background: #00ff00;
+    border: 2px solid #000; /* Black border for contrast */
+    border-radius: 50%;
+    box-shadow: 0 0 10px #00ff00; /* Stronger initial glow */
+    animation: radar-pulse 2s infinite; /* Throb effect */
+}
+
+@keyframes radar-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 0, 0.7);
+    }
+    70% {
+        box-shadow: 0 0 0 15px rgba(0, 255, 0, 0); /* Expands outward */
+    }
+    100% {
+        box-shadow: 0 0 0 0 rgba(0, 255, 0, 0);
+    }
+}

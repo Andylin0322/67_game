@@ -1,20 +1,127 @@
 {
     "NEON_STALKER": {
-        "password": "...",
-        "region": "NA",
-        "friends": ["andrew","CYBER_GHOST"],
-        "lifetime_finds": 100,
-        "daily_finds": 10,
-        "total_score": 1000,
-        "last_login": "2023-10-27" 
+        "password": "HAKUNAMATATA1!",
+        "region": "EUROPE",
+        "friends": [
+            "andrew"
+        ],
+        "lifetime_finds": 0,
+        "total_score": 0,
+        "daily_finds": 0,
+        "weekly_finds": 0,
+        "last_find_date": "2026-02-08",
+        "last_find_week": 6
     },
     "andrew": {
         "password": "HAKUNAMATATA1!",
         "region": "Asia",
-        "friends": ["NEON_STALKER"],
-        "lifetime_finds": 9,
+        "friends": [
+            "NEON_STALKER",
+            "DATABREAKER_77",
+            "CHROME_HEART"
+        ],
+        "lifetime_finds": 4,
+        "total_score": 10400,
+        "daily_finds": 4,
+        "weekly_finds": 4,
+        "last_find_date": "2026-02-08",
+        "last_find_week": 6,
+        "find_history": [
+            {
+                "timestamp": "2026-02-08 18:36:30.446401",
+                "count": 1,
+                "lat": 1.3443341182166086,
+                "lon": 103.94844749806276,
+                "image": "output_86db075c.jpg"
+            },
+            {
+                "timestamp": "2026-02-08 19:09:59.114854",
+                "count": 1,
+                "lat": 1.3442808195831049,
+                "lon": 103.94847440313372,
+                "image": "output_9a3160be.jpg"
+            },
+            {
+                "timestamp": "2026-02-08 19:23:23.449511",
+                "count": 1,
+                "lat": 1.3257305555555556,
+                "lon": 103.80596944444444,
+                "image": "output_e5350a7a.jpg"
+            },
+            {
+                "timestamp": "2026-02-08 19:33:36.273383",
+                "count": 1,
+                "lat": 1.3257305555555556,
+                "lon": 103.80596944444444,
+                "image": "output_df8ff26e.jpg"
+            }
+        ]
+    },
+    "ZER0_C00L": {
+        "password": "pass",
+        "region": "NA",
+        "friends": [],
+        "friend_requests_received": [],
+        "lifetime_finds": 340,
+        "total_score": 45000,
+        "daily_finds": 12,
+        "weekly_finds": 45,
+        "last_find_date": "2026-02-08"
+    },
+    "ACID_BURN": {
+        "password": "pass",
+        "region": "ASIA",
+        "friends": [],
+        "friend_requests_received": [
+            "NEON_STALKER"
+        ],
+        "lifetime_finds": 210,
+        "total_score": 22000,
+        "daily_finds": 8,
+        "weekly_finds": 30,
+        "last_find_date": "2026-02-07"
+    },
+    "GHOST_SHELL": {
+        "password": "pass",
+        "region": "ASIA",
+        "friends": [
+            "NEON_STALKER"
+        ],
+        "friend_requests_received": [],
+        "lifetime_finds": 80,
+        "total_score": 9000,
+        "daily_finds": 2,
+        "weekly_finds": 10,
+        "last_find_date": "2026-02-08"
+    },
+    "CHROME_HEART": {
+        "password": "pass",
+        "region": "NA",
+        "friends": [
+            "andrew"
+        ],
+        "friend_requests_received": [],
+        "lifetime_finds": 15,
+        "total_score": 1500,
         "daily_finds": 0,
-        "total_score": 900,
-        "last_login": "2023-10-27" 
+        "weekly_finds": 2,
+        "last_find_date": "2026-02-01"
+    },
+    "DATABREAKER_77": {
+        "password": "pass",
+        "region": "EUROPE",
+        "friends": [
+            "andrew"
+        ],
+        "friend_requests_received": [],
+        "lifetime_finds": 500,
+        "total_score": 80000,
+        "daily_finds": 20,
+        "weekly_finds": 100,
+        "last_find_date": "2026-02-08"
+    },
+    "_system_settings": {
+        "last_daily_reset": "2026-02-08",
+        "last_weekly_reset_week": 6
     }
 }
