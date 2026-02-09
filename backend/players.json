@@ -22,8 +22,8 @@
         ],
         "lifetime_finds": 4,
         "total_score": 10400,
-        "daily_finds": 4,
-        "weekly_finds": 4,
+        "daily_finds": 0,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-08",
         "last_find_week": 6,
         "find_history": [
@@ -64,8 +64,8 @@
         "friend_requests_received": [],
         "lifetime_finds": 340,
         "total_score": 45000,
-        "daily_finds": 12,
-        "weekly_finds": 45,
+        "daily_finds": 0,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-08"
     },
     "ACID_BURN": {
@@ -77,8 +77,8 @@
         ],
         "lifetime_finds": 210,
         "total_score": 22000,
-        "daily_finds": 8,
-        "weekly_finds": 30,
+        "daily_finds": 0,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-07"
     },
     "GHOST_SHELL": {
@@ -90,8 +90,8 @@
         "friend_requests_received": [],
         "lifetime_finds": 80,
         "total_score": 9000,
-        "daily_finds": 2,
-        "weekly_finds": 10,
+        "daily_finds": 0,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-08"
     },
     "CHROME_HEART": {
@@ -104,7 +104,7 @@
         "lifetime_finds": 15,
         "total_score": 1500,
         "daily_finds": 0,
-        "weekly_finds": 2,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-01"
     },
     "DATABREAKER_77": {
@@ -116,12 +116,22 @@
         "friend_requests_received": [],
         "lifetime_finds": 500,
         "total_score": 80000,
-        "daily_finds": 20,
-        "weekly_finds": 100,
+        "daily_finds": 0,
+        "weekly_finds": 0,
         "last_find_date": "2026-02-08"
     },
     "_system_settings": {
-        "last_daily_reset": "2026-02-08",
-        "last_weekly_reset_week": 6
+        "last_daily_reset": "2026-02-09",
+        "last_weekly_reset_week": 7
+    },
+    "chef": {
+        "password": "IwantTOsl33p!really",
+        "region": "GLOBAL",
+        "friends": [],
+        "lifetime_finds": 0,
+        "total_score": 0,
+        "daily_finds": 0,
+        "weekly_finds": 0,
+        "last_find_date": "2026-02-09"
     }
 }
