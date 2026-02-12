@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PROJECT 67 // TERMINAL</title>
     <link rel="stylesheet" href="static/style.css">
-
+    
     <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 
@@ -18,8 +18,8 @@
     
     <nav class="cyber-nav">
         <div class="nav-brand">PROJECT_67</div>
+        <button class="cyber-btn small" onclick="toggleIntel()" style="margin-left: auto; margin-right: 10px;">[ RULES ]</button>
         <div id="nav-user" class="nav-user hidden">
-            <div class="user-avatar"></div>
             <span id="display-username">USER</span>
             <button class="logout-btn" onclick="logout()">[LOGOUT]</button>
         </div>
@@ -30,7 +30,6 @@
     </nav>
 
     <div class="container">
-        
         <section id="auth-section" class="widget main-widget">
             <div class="widget-header">AUTHENTICATION_REQUIRED</div>
             <div class="auth-forms">
@@ -44,11 +43,11 @@
 
                 <form id="signup-form" class="hidden" onsubmit="handleAuth(event, 'signup')">
                     <h3>// NEW_OPERATOR_REGISTRATION</h3>
-                    <input type="text" name="username" placeholder="CHOOSE_CODENAME" required>
+                    <input type="text" name="username" placeholder="CODENAME" required>
                     <input type="password" name="password" placeholder="PASSWORD" required>
-                    <input type="password" name="confirm_password" placeholder="CONFIRM_PASSWORD" required>
+                    <input type="password" name="confirm_password" placeholder="CONFIRM" required>
                     <p class="error-msg" id="signup-error"></p>
-                    <button type="submit" class="cyber-btn">INITIALIZE_ACCOUNT</button>
+                    <button type="submit" class="cyber-btn">INITIALIZE</button>
                 </form>
             </div>
             <div class="auth-toggle">
@@ -57,118 +56,136 @@
         </section>
 
         <section id="dashboard-section" class="hidden">
-            
-            <div class="stats-bar">
-                <div class="stat-box">
-                    <label>LIFETIME_FINDS</label>
-                    <div id="stat-finds" class="value">0</div>
-                </div>
-                <div class="stat-box">
-                    <label>TOTAL_SCORE</label>
-                    <div id="stat-score" class="value">0</div>
-                </div>
-            </div>
-
-            <div class="widget main-widget">
-                <div class="widget-header">SCANNER_V2.0</div>
-                
-                <div class="viewfinder" id="viewfinder">
-                    <div class="scanner-line"></div>
-                    <span class="corner tl"></span><span class="corner tr"></span>
-                    <span class="corner bl"></span><span class="corner br"></span>
-                    
-                    <div id="instruction-text" class="instruction-text">READY_FOR_INPUT</div>
-                    
-                    <img id="result-image" class="result-img hidden" src="" alt="Scan Result">
-                </div>
-
-                <div id="scan-results" class="scan-results hidden">
-                    <div class="result-row">
-                        <span>TARGETS: <b id="res-found" style="color:var(--neon-green)">0</b></span>
-                        <span>POINTS: <b id="res-points" style="color:var(--neon-green)">0</b></span>
+            <div class="main-widget">
+                <div class="stats-bar">
+                    <div class="stat-box">
+                        <label>SCORE</label>
+                        <div id="stat-score" class="value">0</div>
+                    </div>
+                    <div class="stat-box">
+                        <label>LIFETIME</label>
+                        <div id="stat-finds" class="value">0</div>
                     </div>
                 </div>
 
-                <div class="controls">
-                    <button class="cyber-btn" onclick="document.getElementById('camera-input').click()">[ CAM ]</button>
-                    <button class="cyber-btn secondary" onclick="document.getElementById('gallery-input').click()">[ FILE ]</button>
-                </div>
+                <div class="widget main-widget">
+                    <div class="widget-header">GEMINI_LINK_V3.0 // LIVE_FEED</div>
+                    
+                    <div class="viewfinder" id="viewfinder">
+                        <div class="scanner-line"></div>
+                        <div id="instruction-text" class="instruction-text">AWAITING_INPUT</div>
+                        
+                        <img id="result-image" class="result-img hidden" style="width: 100%; height: 100%; object-fit: contain;">
+                        
+                        <video id="result-video" class="result-img hidden" style="width: 100%; height: 100%; object-fit: contain;" controls playsinline muted autoplay></video>
+                    </div>
 
-                <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
-                <input type="file" id="gallery-input" accept="image/*" hidden>
+                    <div id="scan-results" class="scan-results hidden">
+                        <div class="result-row">
+                            <span id="res-rarity" class="rarity-badge common">COMMON</span>
+                            <span>PTS: <b id="res-points" style="color:var(--neon-green)">0</b></span>
+                        </div>
+                        <div class="ai-log-box">
+                            <span class="ai-label">OVERSEER_LOG //</span>
+                            <p id="res-ai-log" class="typing-effect">...</p>
+                        </div>
+                    </div>
+                    <div class="controls">
+                        <label class="cyber-btn">
+                            [ SNAPSHOT ]
+                            <input type="file" id="camera-input" accept="image/*" capture="environment" hidden>
+                        </label>
+                        
+                        <label class="cyber-btn secondary">
+                            [ REC_VIDEO ]
+                            <input type="file" id="video-input" accept="video/*" capture="environment" hidden>
+                        </label>
+                    </div>
+                </div>
             </div>
 
             <div class="leaderboard-container">
                 <div class="leaderboard-header">
                     <h2 class="glitch" data-text="NET_RANKINGS">NET_RANKINGS</h2>
-                    
                     <div class="lb-controls">
-                        <div class="lb-select-group">
-                            <label>SCOPE:</label>
-                            <select id="lb-scope" onchange="fetchLeaderboard()">
-                                <option value="global">GLOBAL</option>
-                                <option value="regional">REGIONAL</option>
-                                <option value="friends">FRIENDS</option>
-                            </select>
-                        </div>
-                        <div class="lb-select-group">
-                            <label>TIME:</label>
-                            <select id="lb-timeframe" onchange="fetchLeaderboard()">
-                                <option value="all_time">ALL TIME</option>
-                                <option value="weekly">WEEKLY</option>
-                                <option value="daily">DAILY</option>
-                            </select>
-                        </div>
+                        <select id="lb-scope" onchange="fetchLeaderboard()"><option value="global">GLOBAL</option><option value="friends">FRIENDS</option></select>
+                        <select id="lb-timeframe" onchange="fetchLeaderboard()"><option value="all_time">ALL TIME</option><option value="daily">DAILY</option></select>
                     </div>
                 </div>
-
                 <div class="leaderboard-body custom-scrollbar">
                     <table id="lb-table">
-                        <thead>
-                            <tr>
-                                <th>RK</th>
-                                <th>OPERATIVE</th>
-                                <th>RGN</th>
-                                <th>SCORE</th>
-                            </tr>
-                        </thead>
-                        <tbody id="lb-content">
-                            </tbody>
+                        <thead><tr><th>RK</th><th>OP</th><th>RGN</th><th>SCORE</th></tr></thead>
+                        <tbody id="lb-content"></tbody>
                     </table>
-                </div>
-                
-                <div class="lb-footer">
-                    STATUS: <span class="blink">LIVE</span>
                 </div>
             </div>
             <div class="widget main-widget">
                 <div class="widget-header">COMMUNICATIONS_UPLINK</div>
                 
-                <div class="social-input-group">
-                    <input type="text" id="friend-target-input" placeholder="ENTER_OPERATIVE_ID">
-                    <button class="cyber-btn small" onclick="sendFriendRequest()">[ SEND_REQ ]</button>
+                <div class="social-input-group" style="display:flex; gap:10px; margin-bottom:10px;">
+                    <input type="text" id="friend-target-input" placeholder="ENTER_CODENAME" style="flex:1; background:transparent; border:1px solid var(--neon-green); color:var(--neon-green); padding:5px;">
+                    <button class="cyber-btn small" onclick="sendFriendRequest()">[ PING ]</button>
                 </div>
-                <div id="social-msg" class="social-msg"></div>
+                <div id="social-msg" class="social-msg" style="height:20px; font-size:0.8em; margin-bottom:10px;"></div>
 
-                <div class="social-split">
-                    <div class="social-col">
-                        <h4 style="color:var(--neon-red)">// PENDING_INBOUND</h4>
-                        <ul id="pending-list" class="social-list">
+                <div class="social-split" style="display:flex; gap:10px; border-top:1px dashed #333; padding-top:10px;">
+                    
+                    <div class="social-col" style="flex:1;">
+                        <h4 style="color:var(--neon-red); margin:0 0 5px 0; font-size:0.8em;">// INBOUND_REQ</h4>
+                        <ul id="pending-list" class="social-list" style="list-style:none; padding:0; margin:0; font-size:0.9em;">
                             </ul>
                     </div>
                     
-                    <div class="social-col">
-                        <h4 style="color:var(--neon-green)">// ESTABLISHED_LINKS</h4>
-                        <ul id="friends-list" class="social-list">
+                    <div class="social-col" style="flex:1;">
+                        <h4 style="color:var(--neon-green); margin:0 0 5px 0; font-size:0.8em;">// ESTABLISHED_LINKS</h4>
+                        <ul id="friends-list" class="social-list" style="list-style:none; padding:0; margin:0; font-size:0.9em;">
                             </ul>
                     </div>
                 </div>
             </div>
+
             <div class="widget main-widget">
-                <div class="widget-header">SECTOR_HEATMAP // SINGAPORE_GRID</div>
-                <div id="map-container" style="height: 500px; width: 100%; background: #001100;"></div>
-                <div class="map-status">
-                    DENSITY_SCAN: <span id="map-status-text" class="blink">OFFLINE</span>
+                <div class="widget-header">SECTOR_HEATMAP</div>
+                <div id="map-container" style="height: 400px; width: 100%; background: #000;"></div>
+                 <div class="map-status">
+                    STATUS: <span id="map-status-text" class="blink">OFFLINE</span>
+                </div>
+            </div>
+
+            <div id="intel-modal" class="modal hidden">
+                <div class="modal-content widget main-widget">
+                    <div class="widget-header">
+                        SCORING_PROTOCOLS_V1
+                        <span class="close-btn" onclick="toggleIntel()">[X]</span>
+                    </div>
+                    <div class="intel-body">
+                        <p style="color:var(--neon-green)">// OBJECTIVE: CAPTURE "67" IN THE WILD.</p>
+                        <ul class="tier-list">
+                            <li class="tier common">
+                                <span class="badge common">TIER 1: MAN-MADE</span>
+                                <span class="points">10 - 50 PTS</span>
+                                <p>Handwritten, Graffiti, Deliberate drawings.</p>
+                            </li>
+                            <li class="tier uncommon">
+                                <span class="badge uncommon">TIER 2: UNCOMMON</span>
+                                <span class="points">51 - 150 PTS</span>
+                                <p>Printed signs, Receipts, License plates, Serial numbers.</p>
+                            </li>
+                            <li class="tier rare">
+                                <span class="badge rare">TIER 3: MECHANICAL</span>
+                                <span class="points">151 - 300 PTS</span>
+                                <p>Weighing scales, Clocks (6:07), Moving parts, Shadows.</p>
+                            </li>
+                            <li class="tier legendary">
+                                <span class="badge legendary">TIER 4: LEGENDARY</span>
+                                <span class="points">301 - 500 PTS</span>
+                                <p>Clouds, Smoke, Nature, Massive architecture, Coincidences.</p>
+                            </li>
+                        </ul>
+                        <div class="warning-box">
+                            WARNING: DIGITAL SCREENS DETECTED = <span style="color:red">0 PTS (REJECTED)</span>
+                        </div>
+                    </div>
                 </div>
             </div>
 
@@ -176,5 +193,11 @@
     </div>
 
     <script src="static/script.js"></script>
+    <script>
+        function toggleIntel() {
+            const modal = document.getElementById('intel-modal');
+            if (modal) modal.classList.toggle('hidden');
+        }
+    </script>
 </body>
 </html>

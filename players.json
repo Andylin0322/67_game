@@ -1,0 +1,1048 @@
+{
+    "_system_settings": {},
+    "Unit_67": {
+        "password": "bot",
+        "region": "GLOBAL",
+        "lifetime_finds": 25,
+        "total_score": 6172,
+        "find_history": [
+            {
+                "timestamp": "2026-02-09 23:21:21.848113",
+                "score": 30,
+                "rarity": "COMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.304001657350996,
+                "lon": 103.7451287435235,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:21.848155",
+                "score": 372,
+                "rarity": "LEGENDARY",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.2783457427845226,
+                "lon": 103.7502879152372,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 07:21:21.848331",
+                "score": 483,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.385332701522137,
+                "lon": 103.79900261530906,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 11:21:21.848341",
+                "score": 462,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.259860589260838,
+                "lon": 103.97488011148597,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 23:21:21.848400",
+                "score": 121,
+                "rarity": "UNCOMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.397820706766974,
+                "lon": 103.77362852703969,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 19:21:21.848456",
+                "score": 373,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4215384030983786,
+                "lon": 103.7921874116063,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 00:21:21.848465",
+                "score": 488,
+                "rarity": "LEGENDARY",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.30750864919333,
+                "lon": 103.79324543814317,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 03:21:21.848484",
+                "score": 18,
+                "rarity": "COMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4192573921046425,
+                "lon": 103.9566912959219,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 08:21:21.848540",
+                "score": 392,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.272760986463213,
+                "lon": 103.61234275905898,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 12:21:21.848549",
+                "score": 485,
+                "rarity": "LEGENDARY",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.335934586294577,
+                "lon": 103.84305933412622,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 20:21:21.848558",
+                "score": 67,
+                "rarity": "UNCOMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.4062404825206498,
+                "lon": 103.86782377354899,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 03:21:21.848577",
+                "score": 86,
+                "rarity": "UNCOMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3569597799390425,
+                "lon": 103.66089325895267,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 13:21:21.848625",
+                "score": 179,
+                "rarity": "RARE",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.319943269631868,
+                "lon": 103.98445917767214,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 20:21:52.248748",
+                "score": 485,
+                "rarity": "LEGENDARY",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3167144172139775,
+                "lon": 103.93683001468705,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 12:21:52.248789",
+                "score": 17,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.4056555031441271,
+                "lon": 103.61372252615973,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 14:21:52.248813",
+                "score": 12,
+                "rarity": "COMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.3347055329785786,
+                "lon": 103.82395238031086,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 12:21:52.248843",
+                "score": 124,
+                "rarity": "UNCOMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.4309776135957557,
+                "lon": 103.63300232339208,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 14:21:52.248874",
+                "score": 32,
+                "rarity": "COMMON",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.282945389283224,
+                "lon": 103.96412194699685,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 03:21:52.248880",
+                "score": 43,
+                "rarity": "COMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.292671785703372,
+                "lon": 103.6139240318888,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 13:21:52.248901",
+                "score": 393,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.437092062478103,
+                "lon": 103.62228798714226,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 01:21:52.248932",
+                "score": 370,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.3119540235389402,
+                "lon": 103.82442542429463,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 21:21:52.248987",
+                "score": 19,
+                "rarity": "COMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.4272328060135675,
+                "lon": 103.83200750211189,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 23:21:52.248992",
+                "score": 456,
+                "rarity": "LEGENDARY",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.3436113850426814,
+                "lon": 103.72835451445621,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 17:21:52.249016",
+                "score": 250,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4021065452196197,
+                "lon": 103.8185708183466,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 20:21:52.249026",
+                "score": 415,
+                "rarity": "LEGENDARY",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.356032788122186,
+                "lon": 103.8156248875903,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            }
+        ],
+        "daily_finds": 6172
+    },
+    "System_Daemon": {
+        "password": "bot",
+        "region": "GLOBAL",
+        "lifetime_finds": 20,
+        "total_score": 4343,
+        "find_history": [
+            {
+                "timestamp": "2026-02-09 14:21:21.848174",
+                "score": 38,
+                "rarity": "COMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.2750843236043372,
+                "lon": 103.63679536490632,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 13:21:21.848200",
+                "score": 47,
+                "rarity": "COMMON",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2829453413002851,
+                "lon": 103.84799605474781,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 20:21:21.848223",
+                "score": 104,
+                "rarity": "UNCOMMON",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.3923545443745156,
+                "lon": 103.75717081058764,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 00:21:21.848418",
+                "score": 120,
+                "rarity": "UNCOMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.2625817284308511,
+                "lon": 103.97953466353556,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 13:21:21.848447",
+                "score": 348,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.253310389871204,
+                "lon": 103.74561480997181,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:21.848475",
+                "score": 235,
+                "rarity": "RARE",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.3547557479053833,
+                "lon": 103.62225505968532,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:21.848503",
+                "score": 398,
+                "rarity": "LEGENDARY",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.417283678456583,
+                "lon": 103.97225959600691,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 04:21:21.848587",
+                "score": 302,
+                "rarity": "LEGENDARY",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.4262581590628862,
+                "lon": 103.86907063033159,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 23:21:21.848596",
+                "score": 17,
+                "rarity": "COMMON",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2775931103688252,
+                "lon": 103.88411079329376,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 14:21:21.848606",
+                "score": 416,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.2704199301245291,
+                "lon": 103.72999703116,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 08:21:21.848693",
+                "score": 149,
+                "rarity": "UNCOMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.369924211452,
+                "lon": 103.99522872798751,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 11:21:52.248864",
+                "score": 451,
+                "rarity": "LEGENDARY",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.4048264014045477,
+                "lon": 103.81176785706509,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 02:21:52.248869",
+                "score": 453,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4003937247697305,
+                "lon": 103.72714425944136,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 07:21:52.248890",
+                "score": 47,
+                "rarity": "COMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.272461974880094,
+                "lon": 103.96573951119348,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 02:21:52.248895",
+                "score": 12,
+                "rarity": "COMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.268610632581527,
+                "lon": 103.86272865691011,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 06:21:52.248926",
+                "score": 32,
+                "rarity": "COMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.3075897720590715,
+                "lon": 103.73319196950459,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 11:21:52.248947",
+                "score": 179,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.2922493320833042,
+                "lon": 103.76773644239536,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 17:21:52.248952",
+                "score": 43,
+                "rarity": "COMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.3639379561808473,
+                "lon": 103.92073314957727,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 07:21:52.248958",
+                "score": 485,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.2811304165084043,
+                "lon": 103.95878931232217,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 21:21:52.249000",
+                "score": 467,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.298582961339871,
+                "lon": 103.70844162833066,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            }
+        ],
+        "daily_finds": 4343
+    },
+    "Ghost_In_Shell": {
+        "password": "bot",
+        "region": "GLOBAL",
+        "lifetime_finds": 14,
+        "total_score": 2563,
+        "find_history": [
+            {
+                "timestamp": "2026-02-08 10:21:21.848189",
+                "score": 256,
+                "rarity": "RARE",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.2548533900310226,
+                "lon": 103.62486679366313,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:21.848244",
+                "score": 256,
+                "rarity": "RARE",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2779680871591863,
+                "lon": 103.7575606990111,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 22:21:21.848267",
+                "score": 89,
+                "rarity": "UNCOMMON",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2679832124601276,
+                "lon": 103.92395832323162,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 07:21:21.848312",
+                "score": 217,
+                "rarity": "RARE",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.2850440637471308,
+                "lon": 103.88905736720041,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 18:21:21.848321",
+                "score": 134,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.3605407395362654,
+                "lon": 103.8637983316888,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 11:21:21.848512",
+                "score": 260,
+                "rarity": "RARE",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.3142805492292393,
+                "lon": 103.75057180002632,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 02:21:21.848521",
+                "score": 39,
+                "rarity": "COMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.4211491181443976,
+                "lon": 103.66532183345723,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 19:21:21.848568",
+                "score": 138,
+                "rarity": "UNCOMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4075895914757932,
+                "lon": 103.62937433782464,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:52.248837",
+                "score": 183,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.2536471585350781,
+                "lon": 103.95472378069144,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 14:21:52.248853",
+                "score": 387,
+                "rarity": "LEGENDARY",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.3944850830730753,
+                "lon": 103.64784686568908,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 03:21:52.248858",
+                "score": 112,
+                "rarity": "UNCOMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3314336580898367,
+                "lon": 103.76554353239538,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 13:21:52.248906",
+                "score": 67,
+                "rarity": "UNCOMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3411648349679282,
+                "lon": 103.63870969410428,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 07:21:52.248942",
+                "score": 203,
+                "rarity": "RARE",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.2974738668443981,
+                "lon": 103.96999708682003,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 07:21:52.249011",
+                "score": 222,
+                "rarity": "RARE",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2749255887331472,
+                "lon": 103.96658547937281,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            }
+        ],
+        "daily_finds": 2563
+    },
+    "Net_Runner_X": {
+        "password": "bot",
+        "region": "GLOBAL",
+        "lifetime_finds": 19,
+        "total_score": 3397,
+        "find_history": [
+            {
+                "timestamp": "2026-02-09 20:21:21.848212",
+                "score": 439,
+                "rarity": "LEGENDARY",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.2622563758569076,
+                "lon": 103.69317045372101,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 09:21:21.848233",
+                "score": 11,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3997533395292616,
+                "lon": 103.62686009894648,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 14:21:21.848276",
+                "score": 55,
+                "rarity": "UNCOMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3816136747112324,
+                "lon": 103.7937876794584,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 02:21:21.848286",
+                "score": 64,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.327729474861696,
+                "lon": 103.61568507833587,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 19:21:21.848351",
+                "score": 173,
+                "rarity": "RARE",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.4254847537142332,
+                "lon": 103.99363570466505,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 18:21:21.848361",
+                "score": 13,
+                "rarity": "COMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.3220834595749464,
+                "lon": 103.69558267165374,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 11:21:21.848370",
+                "score": 493,
+                "rarity": "LEGENDARY",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.4489618313441555,
+                "lon": 103.74847210557094,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 04:21:21.848380",
+                "score": 29,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3601600233809794,
+                "lon": 103.6777626560787,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 00:21:21.848389",
+                "score": 158,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3501576529833812,
+                "lon": 103.65420046514126,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 09:21:21.848409",
+                "score": 145,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.4343912711195113,
+                "lon": 103.86231360834765,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 13:21:21.848428",
+                "score": 491,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3162209269477247,
+                "lon": 103.99882554663502,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 12:21:21.848438",
+                "score": 394,
+                "rarity": "LEGENDARY",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.4360790909274312,
+                "lon": 103.7113945711946,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 19:21:21.848494",
+                "score": 94,
+                "rarity": "UNCOMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.442485843719706,
+                "lon": 103.82607745379048,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 20:21:21.848615",
+                "score": 105,
+                "rarity": "UNCOMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.4453685115434753,
+                "lon": 103.84537897089861,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 23:21:52.248795",
+                "score": 285,
+                "rarity": "RARE",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.2984608901884394,
+                "lon": 103.90375895523718,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 06:21:52.248801",
+                "score": 363,
+                "rarity": "LEGENDARY",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.290207028098229,
+                "lon": 103.6788400715164,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 21:21:52.248916",
+                "score": 24,
+                "rarity": "COMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.350649377653529,
+                "lon": 103.80740947390262,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 11:21:52.248937",
+                "score": 48,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.4092764883990663,
+                "lon": 103.91695723350442,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 19:21:52.248972",
+                "score": 13,
+                "rarity": "COMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4017172326368899,
+                "lon": 103.60716334372027,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            }
+        ],
+        "daily_finds": 3397
+    },
+    "Sector_7_Drone": {
+        "password": "bot",
+        "region": "GLOBAL",
+        "lifetime_finds": 22,
+        "total_score": 3456,
+        "find_history": [
+            {
+                "timestamp": "2026-02-09 08:21:21.848255",
+                "score": 282,
+                "rarity": "RARE",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3373383765001818,
+                "lon": 103.95897377683879,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 03:21:21.848301",
+                "score": 368,
+                "rarity": "LEGENDARY",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.4161114582240018,
+                "lon": 103.61824053179554,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 11:21:21.848531",
+                "score": 56,
+                "rarity": "UNCOMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3557697207479198,
+                "lon": 103.8983006153721,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 14:21:21.848661",
+                "score": 131,
+                "rarity": "UNCOMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.2922511372602794,
+                "lon": 103.7428121998976,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 09:21:52.248772",
+                "score": 185,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3127480498221598,
+                "lon": 103.95125548582583,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 23:21:52.248782",
+                "score": 391,
+                "rarity": "LEGENDARY",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.292880304054973,
+                "lon": 103.88841524251761,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 05:21:52.248807",
+                "score": 187,
+                "rarity": "RARE",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3318059706365044,
+                "lon": 103.83811948573084,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 22:21:52.248818",
+                "score": 399,
+                "rarity": "LEGENDARY",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3518157475801047,
+                "lon": 103.68246979084068,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 02:21:52.248824",
+                "score": 17,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.432045737072463,
+                "lon": 103.68112966456368,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 22:21:52.248832",
+                "score": 215,
+                "rarity": "RARE",
+                "reason": "Man-made interference found. Low relevance.",
+                "lat": 1.4144670023511972,
+                "lon": 103.82605509489292,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 12:21:52.248848",
+                "score": 169,
+                "rarity": "RARE",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.3018293228607187,
+                "lon": 103.79009481338814,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 13:21:52.248885",
+                "score": 11,
+                "rarity": "COMMON",
+                "reason": "Detected trace amounts of glitch energy in sector.",
+                "lat": 1.404675828659695,
+                "lon": 103.9184521261174,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 19:21:52.248911",
+                "score": 31,
+                "rarity": "COMMON",
+                "reason": "Shadow alignment optimal. Target verified.",
+                "lat": 1.312252680634804,
+                "lon": 103.83703620624938,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 22:21:52.248922",
+                "score": 150,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.3400019016942792,
+                "lon": 103.75896986198052,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 09:21:52.248967",
+                "score": 109,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.325966767986659,
+                "lon": 103.74535291144213,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 01:21:52.248977",
+                "score": 117,
+                "rarity": "UNCOMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.4042688105856576,
+                "lon": 103.89739626336284,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 15:21:52.248982",
+                "score": 181,
+                "rarity": "RARE",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.2958598273041015,
+                "lon": 103.8139771968757,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 12:21:52.249006",
+                "score": 91,
+                "rarity": "UNCOMMON",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.394869863081519,
+                "lon": 103.92748875846057,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 19:21:52.249021",
+                "score": 11,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.3721063863253875,
+                "lon": 103.88369577862248,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 00:21:52.249031",
+                "score": 119,
+                "rarity": "UNCOMMON",
+                "reason": "Atmospheric disturbance pattern matches protocol 67.",
+                "lat": 1.2912601859175292,
+                "lon": 103.86360146469346,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-08 23:21:52.249036",
+                "score": 189,
+                "rarity": "RARE",
+                "reason": "Bio-digital feedback loop detected.",
+                "lat": 1.3731371635823042,
+                "lon": 103.96748071586835,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 05:21:52.249041",
+                "score": 47,
+                "rarity": "COMMON",
+                "reason": "Visual anomaly confirmed. Structure mimics numerical constant 67.",
+                "lat": 1.2837757886541021,
+                "lon": 103.62960382239845,
+                "media_url": "/static/results/static_noise.jpg",
+                "type": "image"
+            }
+        ],
+        "daily_finds": 3456
+    }
+}

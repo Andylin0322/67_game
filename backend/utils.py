@@ -1,6 +1,7 @@
 import os
 from PIL import Image, ExifTags
 from pillow_heif import register_heif_opener
+from moviepy.editor import VideoFileClip 
 
 # Enable HEIC support globally
 register_heif_opener()
@@ -35,16 +36,11 @@ def get_decimal_from_dms(dms, ref):
     return decimal
 
 def get_image_coordinates(filepath):
-    """
-    Extracts GPS coordinates from an image file.
-    Returns (lat, lon) or None.
-    """
     try:
         img = Image.open(filepath)
         exif_data = img._getexif()
         
-        if not exif_data:
-            return None
+        if not exif_data: return None
 
         gps_info = {}
         for tag, value in exif_data.items():
@@ -53,8 +49,7 @@ def get_image_coordinates(filepath):
                 gps_info = value
                 break
         
-        if not gps_info:
-            return None
+        if not gps_info: return None
 
         lat_ref = gps_info.get(1)
         lat_dms = gps_info.get(2)
@@ -71,3 +66,30 @@ def get_image_coordinates(filepath):
         return None
     
     return None
+
+def convert_mov_to_mp4(input_path):
+    """
+    Converts a .mov file to .mp4 using moviepy.
+    """
+    # Create new output path
+    output_path = os.path.splitext(input_path)[0] + ".mp4"
+    
+    try:
+        # Load the video
+        clip = VideoFileClip(input_path)
+        
+        # Write to mp4
+        clip.write_videofile(
+            output_path, 
+            codec="libx264", 
+            audio_codec="aac", 
+            preset="ultrafast",
+            verbose=False,
+            logger=None
+        )
+        
+        clip.close()
+        return output_path
+    except Exception as e:
+        print(f"Video Conversion Failed: {e}")
+        return None

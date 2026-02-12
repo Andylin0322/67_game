@@ -18,13 +18,14 @@
         "friends": [
             "NEON_STALKER",
             "DATABREAKER_77",
-            "CHROME_HEART"
+            "CHROME_HEART",
+            "chef"
         ],
-        "lifetime_finds": 4,
-        "total_score": 10400,
-        "daily_finds": 0,
-        "weekly_finds": 0,
-        "last_find_date": "2026-02-08",
+        "lifetime_finds": 11,
+        "total_score": 10717,
+        "daily_finds": 40,
+        "weekly_finds": 317,
+        "last_find_date": "2026-02-12",
         "last_find_week": 6,
         "find_history": [
             {
@@ -54,14 +55,87 @@
                 "lat": 1.3257305555555556,
                 "lon": 103.80596944444444,
                 "image": "output_df8ff26e.jpg"
+            },
+            {
+                "timestamp": "2026-02-10 03:51:01.457844",
+                "score": 67,
+                "rarity": "UNCOMMON",
+                "reason": "The red magazine in the center is identified as 'Magazine B' Issue 67 (Tsutaya). While the motion blur obscures the numerals, the characteristic red grid cover is unique to this specific issue, confirming the presence of the number '67' on the product.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/44fd7b8e-5948-40f0-9832-1e07034d02fd.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 08:01:57.942967",
+                "score": 30,
+                "rarity": "COMMON",
+                "reason": "Two rows of magnetic spheres are manually arranged to represent the digits 6 and 7 through their respective counts (a row of 6 spheres and a row of 7 spheres), creating a symbolic '67'.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/03158f53-08bc-4dfb-b871-d282950039c8.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 08:27:32.607018",
+                "score": 75,
+                "rarity": "UNCOMMON",
+                "reason": "Two distinct groups of magnetic beads are arranged side-by-side, with the left group containing 6 beads and the right group containing 7 beads.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/a281ae33-430e-4a5d-92bf-761b7b08fdc6.mp4",
+                "type": "video"
+            },
+            {
+                "timestamp": "2026-02-10 08:31:33.075713",
+                "score": 15,
+                "rarity": "COMMON",
+                "reason": "Handwritten numerals '6' and '7' on a blue paper surface. Fits Tier 1 criteria for intentional man-made detection.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/965bee24-60bb-4da9-a0d5-b9b5235776d7.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-10 08:32:23.414550",
+                "score": 45,
+                "rarity": "COMMON",
+                "reason": "Auditory pattern detected: a person snaps their fingers 6 times, followed by a brief pause, and then 7 times.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/efec6127-0260-4900-bc9d-61e956420953.mp4",
+                "type": "video"
+            },
+            {
+                "timestamp": "2026-02-10 08:33:34.746040",
+                "score": 45,
+                "rarity": "COMMON",
+                "reason": "Clear auditory pattern detected: 6 beats followed by 7 beats (claps and snaps) repeated throughout the video.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/1263bfab-92df-4cd5-b380-225a35cac898.mp4",
+                "type": "video"
+            },
+            {
+                "timestamp": "2026-02-12 10:02:15.501754",
+                "score": 40,
+                "rarity": "COMMON",
+                "reason": "Two-handed human gesture intentionally forming the numerals '6' and '7'. The right hand creates a loop for the '6' while the left hand's index finger and wrist orientation form the '7'.",
+                "lat": null,
+                "lon": null,
+                "media_url": "/static/results/c4a77996-1449-4465-a186-553d7e72d781.jpg",
+                "type": "image"
             }
-        ]
+        ],
+        "friend_requests_received": []
     },
     "ZER0_C00L": {
         "password": "pass",
         "region": "NA",
         "friends": [],
-        "friend_requests_received": [],
+        "friend_requests_received": [
+            "andrew"
+        ],
         "lifetime_finds": 340,
         "total_score": 45000,
         "daily_finds": 0,
@@ -121,17 +195,133 @@
         "last_find_date": "2026-02-08"
     },
     "_system_settings": {
-        "last_daily_reset": "2026-02-09",
+        "last_daily_reset": "2026-02-12",
         "last_weekly_reset_week": 7
     },
     "chef": {
         "password": "IwantTOsl33p!really",
         "region": "GLOBAL",
-        "friends": [],
+        "friends": [
+            "andrew"
+        ],
         "lifetime_finds": 0,
         "total_score": 0,
         "daily_finds": 0,
         "weekly_finds": 0,
         "last_find_date": "2026-02-09"
+    },
+    "Neon_Viper": {
+        "password": "password123",
+        "region": "SG_CENTRAL",
+        "friends": [
+            "Glitch_01",
+            "Kaito_Kid"
+        ],
+        "lifetime_finds": 42,
+        "total_score": 12500,
+        "daily_finds": 0,
+        "weekly_finds": 1200,
+        "last_find_date": "2026-02-10",
+        "find_history": [
+            {
+                "timestamp": "2026-02-10 09:15:22.123456",
+                "score": 350,
+                "rarity": "LEGENDARY",
+                "reason": "TARGET_LOCKED: Cloud formation above Marina Bay Sands perfectly mimicking the '67' glyph. Atmospheric conditions optimal.",
+                "lat": 1.2834,
+                "lon": 103.8607,
+                "media_url": "/static/results/demo_cloud.jpg",
+                "type": "image"
+            },
+            {
+                "timestamp": "2026-02-09 18:30:00",
+                "score": 50,
+                "rarity": "COMMON",
+                "reason": "IDENTIFIED: Speed limit signage in Sector 4. Low entropy detection.",
+                "lat": 1.29027,
+                "lon": 103.851959,
+                "media_url": "/static/results/demo_sign.jpg",
+                "type": "image"
+            }
+        ]
+    },
+    "Glitch_01": {
+        "password": "password123",
+        "region": "SG_WEST",
+        "friends": [
+            "Neon_Viper"
+        ],
+        "lifetime_finds": 15,
+        "total_score": 4500,
+        "daily_finds": 0,
+        "weekly_finds": 4500,
+        "last_find_date": "2026-02-08",
+        "find_history": [
+            {
+                "timestamp": "2026-02-08 14:20:00",
+                "score": 250,
+                "rarity": "RARE",
+                "reason": "MECHANICAL ANOMALY: Industrial piping in Jurong Island forming distinct '67' topology.",
+                "lat": 1.27,
+                "lon": 103.67,
+                "media_url": "/static/results/demo_pipe.jpg",
+                "type": "image"
+            }
+        ]
+    },
+    "Kaito_Kid": {
+        "password": "password123",
+        "region": "SG_EAST",
+        "friends": [],
+        "lifetime_finds": 89,
+        "total_score": 28900,
+        "daily_finds": 0,
+        "weekly_finds": 5000,
+        "last_find_date": "2026-02-10",
+        "find_history": [
+            {
+                "timestamp": "2026-02-10 11:45:00",
+                "score": 500,
+                "rarity": "LEGENDARY",
+                "reason": "TEMPORAL RIFT: Shadow of Changi Control Tower aligning with runway markings at 11:45 SGT.",
+                "lat": 1.3644,
+                "lon": 103.9915,
+                "media_url": "/static/results/demo_shadow.jpg",
+                "type": "image"
+            }
+        ]
+    },
+    "Null_Pointer": {
+        "password": "password123",
+        "region": "SG_NORTH",
+        "friends": [],
+        "lifetime_finds": 2,
+        "total_score": 20,
+        "daily_finds": 0,
+        "weekly_finds": 20,
+        "last_find_date": "2026-02-05",
+        "find_history": [
+            {
+                "timestamp": "2026-02-05 08:30:00",
+                "score": 10,
+                "rarity": "COMMON",
+                "reason": "LOW VALUE: Handwritten note found in Woodlands checkpoint.",
+                "lat": 1.4425,
+                "lon": 103.7698,
+                "media_url": "/static/results/demo_note.jpg",
+                "type": "image"
+            }
+        ]
+    },
+    "Cyber_Monk": {
+        "password": "password123",
+        "region": "SG_CENTRAL",
+        "friends": [],
+        "lifetime_finds": 108,
+        "total_score": 50000,
+        "daily_finds": 0,
+        "weekly_finds": 0,
+        "last_find_date": "2026-01-20",
+        "find_history": []
     }
 }
